@@ -24,6 +24,10 @@ The application brings these activities together in a centralized interface.
 
 ---
 
+## 📸 Application Preview
+
+![EasyTrends Premium Dashboard](easytrends-dashboard.png)
+
 ## ✨ Key Features
 
 ### 🔍 Batch Processing
